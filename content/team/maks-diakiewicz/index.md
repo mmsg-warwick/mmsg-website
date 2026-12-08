@@ -22,4 +22,4 @@ I'm a PhD student in the [HetSys Centre for Doctoral Training](https://warwick.a
 
 My research is on the modelling of phase change materials for thermal energy storage. Specifically, I'm studying how kinetic undercooling affects the performance of thermal energy storage devices, using both analytical and numerical techniques. I'm also interested in applied mathematics and physics more broadly.
 
-Before my PhD, I completed an integrated master's degree in Theoretical Physics at [Lancaster University](https://www.lancaster.ac.uk/). 
+Before my PhD, I completed an integrated master's degree in Theoretical Physics at [Lancaster University](https://www.lancaster.ac.uk/).
