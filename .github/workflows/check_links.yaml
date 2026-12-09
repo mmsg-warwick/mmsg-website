@@ -29,6 +29,9 @@ jobs:
       - name: Build site
         run: hugo --minify
 
+      # 403 is accepted because publishers and some other sites refuse
+      # automated requests while the link works in a browser. Links that are
+      # really gone fail in other ways (404, DNS or TLS errors).
       - name: Check links
         uses: lycheeverse/lychee-action@v2.9.0
         with:
@@ -38,6 +41,7 @@ jobs:
             --include-mail=false
             --root-dir ./public
             --max-retries 3
+            --accept 100..=103,200..=299,403
             --retry-wait-time 10
             --exclude "^https://doi.org/"
             --exclude "^https://orcid.org/"
