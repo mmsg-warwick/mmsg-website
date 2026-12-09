@@ -86,6 +86,23 @@ The Scheduled Rebuild workflow needs a Netlify build hook URL, stored as a repos
 
 GitHub pauses scheduled workflows in repositories with no activity for 60 days; re-enable it from the Actions tab if that happens.
 
+### Custom domain
+
+The live site is served at <https://www.brosaplanella.xyz>, which must match `baseURL` in [hugo.toml](hugo.toml). The domain is registered with Squarespace, which also hosts its DNS; Netlify only serves the site and issues the HTTPS certificate.
+
+- **Netlify** (**Domain management**): `brosaplanella.xyz` and `www.brosaplanella.xyz` are both attached to the project, with `www` as the primary domain, so the bare domain redirects to it.
+- **Squarespace** (**Domains → brosaplanella.xyz → DNS → DNS Settings → Custom records**):
+
+  | Host  | Type  | Value                      |
+  | ----- | ----- | -------------------------- |
+  | `www` | CNAME | `mmsg-website.netlify.app` |
+  | `@`   | A     | `75.2.60.5`                |
+
+  If Netlify ever changes these values, it shows the new ones next to each domain in **Domain management**.
+- **`brosaplanella.com`** is also registered with Squarespace and forwards permanently to `https://www.brosaplanella.xyz`, keeping the path. This is Squarespace domain forwarding, so it needs nothing on Netlify.
+
+DNS changes can take a few hours to reach everyone, because the old records stay cached until they expire.
+
 ### Updating Hugo or the theme
 
 - **Hugo**: change `HUGO_VERSION` in [netlify.toml](netlify.toml) and `hugo-version` in [check_links.yaml](.github/workflows/check_links.yaml), keeping them the same. Check that the Blowfish version in [go.mod](go.mod) supports it (`hugo mod graph` warns if not).
