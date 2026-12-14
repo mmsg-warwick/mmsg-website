@@ -57,13 +57,16 @@
 		"container-title": "EES Batteries",
 		"DOI": "10.1039/d6eb00182c",
 		"ISSN": "3033-4071",
+		"issue": "6",
 		"journalAbbreviation": "EES Batteries",
 		"note": "PDF: https://rscj.silverchair-cdn.com/rscj/content_public/journal/eb/pap/10.1039_d6eb00182c/1/d6eb00182c.pdf?Expires=1797087440&Signature=OtWT5KNyGYep-X1Rv4NKS0F4SaD0Aq4GUaLs2Oxw1XPNqv7k44KMtjDUu-Et-tssol4Hal6mi0v3wWvKIQ2MKpueSlHruZFsTfHzD-P8AG5GiygCdxe5T~vFyBuoBvSVsgMXoPBYiTIB0wqS5cSnwRfEv5o9OAcdyONcH7bsErjLmfpiNF4IqpbLTCUjqnQJ-idqqlzgEGIlXgfIjJuYmMMt2S16pdUTFGhOyR0w9BuZdn8FgrUq~xs5fgrZew2cZJH16OlDmJxSnWlqfxRm~4fJGAHGaw0JB7NG8rGQ8k4l2fo0W6RN8Fbu3Ire7PH35RKlmlwv5xJ5DjbD5eedow__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA\nSoftware: https://github.com/mmsg-warwick/ragone/tree/published",
+		"page": "1853-1862",
 		"shortTitle": "There is no knee in Ragone",
 		"source": "Silverchair",
 		"title": "There is no knee in Ragone: clarifying battery energy and power fade using Ragone plots",
 		"title-short": "There is no knee in Ragone",
 		"URL": "https://doi.org/10.1039/d6eb00182c",
+		"volume": "2",
 		"author": [
 			{
 				"family": "Brosa Planella",
